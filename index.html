@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Ayu Indah Lestari — Portofolio</title>
+
+  <!-- Google Fonts: Instrument Serif & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#fdfaf2',
+            surface: '#ffffff',
+            surfaceWarm: '#fbf4de',
+            textMain: '#2a2419',
+            muted: '#6b614e',
+            accent: '#c58a1c',
+            accentDark: '#9e6c12',
+            accentSoft: '#f7e9c2',
+            borderWarm: '#ede3c8',
+          },
+          fontFamily: {
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-bg text-textMain font-sans antialiased leading-relaxed selection:bg-accentSoft selection:text-textMain">
+
+  <!-- 1. Sticky Navbar Glassmorphism Ringan -->
+  <header class="sticky top-0 z-30 bg-bg/90 backdrop-blur-md border-b border-borderWarm">
+    <div class="max-w-4xl mx-auto px-5 sm:px-6 py-4 flex items-center justify-between gap-4">
+      <a href="#beranda" class="font-bold text-[15px] tracking-tight text-textMain hover:text-accentDark transition-colors shrink-0">
+        Sri Ayu.
+      </a>
+      <nav class="flex items-center gap-3.5 sm:gap-6 text-xs sm:text-sm font-medium text-muted overflow-x-auto">
+        <a href="#proyek" class="hover:text-accentDark transition-colors shrink-0">Proyek</a>
+        <a href="#pengalaman" class="hover:text-accentDark transition-colors shrink-0">Pengalaman</a>
+        <a href="#sertifikat" class="hover:text-accentDark transition-colors shrink-0">Sertifikat</a>
+        <a href="#karya" class="hover:text-accentDark transition-colors shrink-0">Video</a>
+        <a href="#kontak" class="hover:text-accentDark transition-colors shrink-0">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-5 sm:px-6">
+
+    <!-- 2. Hero Section -->
+    <section id="beranda" class="py-12 sm:py-16 md:py-20 border-b border-borderWarm">
+      <div class="flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-8">
+        <div class="max-w-xl">
+          <p class="text-xs sm:text-sm font-semibold text-accentDark mb-2.5">
+            Ilmu Tasawuf · UIN Syarif Hidayatullah Jakarta
+          </p>
+          <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-normal tracking-tight leading-[1.08] text-textMain mb-4">
+            Sri Ayu Indah Lestari
+          </h1>
+          <p class="text-[15px] sm:text-base text-muted leading-relaxed mb-3.5">
+            Mahasiswa S1 yang teliti dan terbiasa bekerja secara terstruktur. Punya pengalaman magang Event Planner, sekretaris sekaligus humas dan dokumentasi saat KKN, serta aktif di kepanitiaan kampus.
+          </p>
+          <p class="text-sm text-textMain mb-7">
+            <strong class="font-semibold text-accentDark">IPK 3,60</strong> · Jakarta Barat · Terbuka untuk magang, freelance event &amp; administrasi
+          </p>
+
+          <!-- Tombol Aksi -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a
+              href="https://drive.google.com/file/d/1NsYMvf8ChKoSqDKC3r4vyaiC139_0e8H/view?usp=drivesdk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-accent hover:bg-accentDark text-white text-sm font-semibold transition-colors"
+            >
+              Lihat CV (PDF)
+            </a>
+            <a
+              href="https://wa.me/6285117344820"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-surfaceWarm hover:bg-accentSoft border border-borderWarm text-textMain text-sm font-semibold transition-colors"
+            >
+              WhatsApp
+            </a>
+            <a
+              href="mailto:sr.ayuindh@gmail.com"
+              class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-transparent hover:border-accent hover:text-accentDark border border-borderWarm text-textMain text-sm font-semibold transition-colors"
+            >
+              sr.ayuindh@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <!-- Lingkaran Avatar Inisial SA -->
+        <div
+          aria-hidden="true"
+          title="Sri Ayu Indah Lestari"
+          class="w-24 h-24 rounded-full bg-accentSoft border-2 border-borderWarm flex items-center justify-center font-serif text-4xl text-accentDark shrink-0"
+        >
+          SA
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Bagian Proyek & Hasil Kerja (Showcase) -->
+    <section id="proyek" class="py-12 sm:py-16 border-b border-borderWarm">
+      <div class="mb-8">
+        <h2 class="font-serif text-3xl sm:text-[2.2rem] font-normal tracking-tight text-textMain mb-1.5">
+          Proyek &amp; Hasil Kerja
+        </h2>
+        <p class="text-sm sm:text-[15px] text-muted">
+          Bukti nyata dari tugas magang, pengelolaan dokumen, dan luaran kelompok yang pernah saya susun dan rapikan.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        <!-- Proyek 1 -->
+        <article class="bg-surface border border-borderWarm hover:border-accent rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div>
+            <span class="inline-block text-xs font-semibold text-accentDark bg-surfaceWarm border border-borderWarm px-2.5 py-1 rounded-md mb-3">
+              Jejak Pemuda · Online Internship Event Planner
+            </span>
+            <h3 class="font-serif text-2xl font-normal text-textMain leading-snug mb-2">
+              Proposal &amp; Analisis SWOT
+            </h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Konsep acara pemuda offline dan presentasi analisis SWOT.
+            </p>
+          </div>
+          <div>
+            <a
+              href="https://canva.link/6ctbsawqyv4tcif"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-sm font-semibold text-accentDark hover:underline"
+            >
+              Lihat Presentasi (Canva) →
+            </a>
+          </div>
+        </article>
+
+        <!-- Proyek 2 -->
+        <article class="bg-surface border border-borderWarm hover:border-accent rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div>
+            <span class="inline-block text-xs font-semibold text-accentDark bg-surfaceWarm border border-borderWarm px-2.5 py-1 rounded-md mb-3">
+              Editorial &amp; Manajemen Tim · 2026
+            </span>
+            <h3 class="font-serif text-2xl font-normal text-textMain leading-snug mb-2">
+              E-Book KKN 218 Aksanala
+            </h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Koordinasi tim, pembagian tugas, pemantauan progres, dan perapihan luaran e-book kelompok.
+            </p>
+          </div>
+          <div>
+            <a
+              href="https://drive.google.com/file/d/1ctTcHshArD-98oaO74rvqkhwkxtUA8Qn/view?usp=drivesdk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-sm font-semibold text-accentDark hover:underline"
+            >
+              Buka E-Book (PDF) →
+            </a>
+          </div>
+        </article>
+
+        <!-- Proyek 3 -->
+        <article class="bg-surface border border-borderWarm hover:border-accent rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div>
+            <span class="inline-block text-xs font-semibold text-accentDark bg-surfaceWarm border border-borderWarm px-2.5 py-1 rounded-md mb-3">
+              Sekretaris BPH
+            </span>
+            <h3 class="font-serif text-2xl font-normal text-textMain leading-snug mb-2">
+              Contoh Surat Resmi KKN
+            </h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Administrasi surat-menyurat eksternal kegiatan lapangan.
+            </p>
+          </div>
+          <div>
+            <a
+              href="https://drive.google.com/file/d/1CKypp_3q3wAGX8cVo0PBo7hDt8apFQBm/view?usp=drivesdk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-sm font-semibold text-accentDark hover:underline"
+            >
+              Buka Contoh Surat (PDF) →
+            </a>
+          </div>
+        </article>
+
+        <!-- Proyek 4 -->
+        <article class="bg-surface border border-borderWarm hover:border-accent rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div>
+            <span class="inline-block text-xs font-semibold text-accentDark bg-surfaceWarm border border-borderWarm px-2.5 py-1 rounded-md mb-3">
+              Administrasi &amp; Dokumentasi · 2026
+            </span>
+            <h3 class="font-serif text-2xl font-normal text-textMain leading-snug mb-2">
+              Laporan Mingguan &amp; Template KKN
+            </h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Menyusun template laporan mingguan dan merapikan seluruh berkas sebelum diserahkan ke kampus.
+            </p>
+          </div>
+          <div>
+            <a
+              href="https://drive.google.com/file/d/15nAzXDx0CfFQ3RaDBGlTigbBw7tCTLvD/view?usp=drivesdk"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-sm font-semibold text-accentDark hover:underline"
+            >
+              Lihat Laporan (PDF) →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Bagian Dokumentasi & Video Pendek -->
+    <section id="karya" class="py-12 sm:py-16 border-b border-borderWarm">
+      <div class="mb-7">
+        <h2 class="font-serif text-3xl sm:text-[2.1rem] font-normal tracking-tight text-textMain mb-1.5">
+          Dokumentasi &amp; Video Pendek
+        </h2>
+        <p class="text-sm sm:text-[15px] text-muted">
+          Contoh editing santai menggunakan CapCut yang langsung terhubung ke Instagram Reels dan TikTok.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <article class="bg-surface border border-borderWarm hover:border-accent rounded-2xl p-5 flex flex-col justify-between gap-4 transition-colors">
+          <div>
+            <h3 class="font-semibold text-base text-textMain mb-1.5">Vlog Perjalanan &amp; Kota</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Instagram Reels
+            </p>
+          </div>
+          <a
+            href="https://www.instagram.com/reel/DVELGjlkmGI/?evlk=YnUwbGN1b3k5MDE0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-sm font-semibold text-accentDark hover:underline"
+          >
+            Lihat di Instagram →
+          </a>
+        </article>
+
+        <article class="bg-surface border border-borderWarm hover:border-accent rounded-2xl p-5 flex flex-col justify-between gap-4 transition-colors">
+          <div>
+            <h3 class="font-semibold text-base text-textMain mb-1.5">Unboxing &amp; Review Singkat</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              Instagram Reels
+            </p>
+          </div>
+          <a
+            href="https://www.instagram.com/reel/DW-5Tr7kQJK/?knvt=NGlsM2plb3Rkd2g0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-sm font-semibold text-accentDark hover:underline"
+          >
+            Lihat di Instagram →
+          </a>
+        </article>
+
+        <article class="bg-surface border border-borderWarm hover:border-accent rounded-2xl p-5 flex flex-col justify-between gap-4 transition-colors">
+          <div>
+            <h3 class="font-semibold text-base text-textMain mb-1.5">Mini Vlog Masjid Istiqlal</h3>
+            <p class="text-sm text-muted leading-relaxed">
+              TikTok
+            </p>
+          </div>
+          <a
+            href="https://vt.tiktok.com/ZSte91kKA/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-sm font-semibold text-accentDark hover:underline"
+          >
+            Lihat di TikTok →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Bagian Ringkasan Pengalaman -->
+    <section id="pengalaman" class="py-12 sm:py-16 border-b border-borderWarm">
+      <div class="mb-6">
+        <h2 class="font-serif text-3xl sm:text-[2.1rem] font-normal tracking-tight text-textMain mb-1">
+          Ringkasan Pengalaman
+        </h2>
+        <p class="text-sm text-muted">
+          Detail lengkap tiap peran tersedia pada tombol <strong class="font-medium text-textMain">Lihat CV (PDF)</strong>.
+        </p>
+      </div>
+
+      <div class="bg-surface border border-borderWarm rounded-2xl divide-y divide-borderWarm">
+        <div class="px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+          <div>
+            <span class="font-semibold text-[15px] text-textMain">Jejak Pemuda</span>
+            <span class="hidden sm:inline text-muted mx-2">—</span>
+            <span class="block sm:inline text-sm text-accentDark font-medium">Event Planner (Online Internship)</span>
+          </div>
+          <span class="text-xs sm:text-[13px] text-muted shrink-0">Maret – Mei 2026</span>
+        </div>
+
+        <div class="px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+          <div>
+            <span class="font-semibold text-[15px] text-textMain">KKN 218 Aksanala</span>
+            <span class="hidden sm:inline text-muted mx-2">—</span>
+            <span class="block sm:inline text-sm text-accentDark font-medium">Sekretaris (BPH), PIC Humas &amp; Dukungan PDD</span>
+          </div>
+          <span class="text-xs sm:text-[13px] text-muted shrink-0">Juni – November 2026</span>
+        </div>
+
+        <div class="px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+          <div>
+            <span class="font-semibold text-[15px] text-textMain">LDK Syahid</span>
+            <span class="hidden sm:inline text-muted mx-2">—</span>
+            <span class="block sm:inline text-sm text-accentDark font-medium">Bidang Keuangan (Bikeu)</span>
+          </div>
+          <span class="text-xs sm:text-[13px] text-muted shrink-0">2026 (6 Bulan)</span>
+        </div>
+
+        <div class="px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+          <div>
+            <span class="font-semibold text-[15px] text-textMain">Syahid Fair &amp; Malam Keakraban</span>
+            <span class="hidden sm:inline text-muted mx-2">—</span>
+            <span class="block sm:inline text-sm text-accentDark font-medium">Sekretaris Konsumsi</span>
+          </div>
+          <span class="text-xs sm:text-[13px] text-muted shrink-0">2024 – 2025</span>
+        </div>
+
+        <div class="px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+          <div>
+            <span class="font-semibold text-[15px] text-textMain">Hadithfest</span>
+            <span class="hidden sm:inline text-muted mx-2">—</span>
+            <span class="block sm:inline text-sm text-accentDark font-medium">Sponsorship</span>
+          </div>
+          <span class="text-xs sm:text-[13px] text-muted shrink-0">2024</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Bagian Keahlian & Perangkat -->
+    <section id="keahlian" class="py-10 sm:py-12 border-b border-borderWarm">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-accentDark mb-3">Keahlian Utama</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-[13px] px-3 py-1.5 rounded-lg bg-surfaceWarm border border-borderWarm text-textMain">Administrasi &amp; Pencatatan Data</span>
+            <span class="text-[13px] px-3 py-1.5 rounded-lg bg-surfaceWarm border border-borderWarm text-textMain">Event Planning</span>
+            <span class="text-[13px] px-3 py-1.5 rounded-lg bg-surfaceWarm border border-borderWarm text-textMain">Koordinasi &amp; Komunikasi Tim</span>
+            <span class="text-[13px] px-3 py-1.5 rounded-lg bg-surfaceWarm border border-borderWarm text-textMain">Pengelolaan Stok Dasar</span>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-borderWarm rounded-2xl p-5">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-accentDark mb-3">Perangkat</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="text-[13px] px-3 py-1.5 rounded-lg bg-surfaceWarm border border-borderWarm text-textMain">Microsoft Excel</span>
+            <span class="text-[13px] px-3 py-1.5 rounded-lg bg-surfaceWarm border border-borderWarm text-textMain">Microsoft Word</span>
+            <span class="text-[13px] px-3 py-1.5 rounded-lg bg-surfaceWarm border border-borderWarm text-textMain">Canva</span>
+            <span class="text-[13px] px-3 py-1.5 rounded-lg bg-surfaceWarm border border-borderWarm text-textMain">CapCut</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Bagian Sertifikat & Pelatihan -->
+    <section id="sertifikat" class="py-12 sm:py-16 border-b border-borderWarm">
+      <div class="mb-7">
+        <h2 class="font-serif text-3xl sm:text-[2.1rem] font-normal tracking-tight text-textMain mb-1.5">
+          Sertifikat &amp; Pelatihan
+        </h2>
+        <p class="text-sm sm:text-[15px] text-muted">
+          Klik kartu untuk langsung membuka file sertifikat aslinya di Google Drive.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <a
+          href="https://drive.google.com/file/d/1nF__DG0VQVMgzYbq4yoA_KoB7fp4kyTY/view?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-surface border border-borderWarm hover:border-accent hover:bg-[#fffdf7] hover:-translate-y-0.5 rounded-2xl p-4 flex flex-col justify-between gap-2.5 transition-all"
+        >
+          <div>
+            <div class="font-semibold text-sm leading-snug text-textMain mb-1">
+              Pretty Preneur: "The Art of Beauty"
+            </div>
+            <div class="text-xs text-muted">DEMA FPsi UIN Jakarta · Nov 2026</div>
+          </div>
+          <div class="text-xs font-semibold text-accentDark">Buka Sertifikat →</div>
+        </a>
+
+        <a
+          href="https://drive.google.com/file/d/1Rngxz38nHp5al1Hy2QWbZ9kCoz20YrNA/view?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-surface border border-borderWarm hover:border-accent hover:bg-[#fffdf7] hover:-translate-y-0.5 rounded-2xl p-4 flex flex-col justify-between gap-2.5 transition-all"
+        >
+          <div>
+            <div class="font-semibold text-sm leading-snug text-textMain mb-1">
+              Peserta Aktif KKN Kelompok 218
+            </div>
+            <div class="text-xs text-muted">LP2M UIN Jakarta · 2026</div>
+          </div>
+          <div class="text-xs font-semibold text-accentDark">Buka Sertifikat →</div>
+        </a>
+
+        <a
+          href="https://drive.google.com/file/d/10_knuYKU8HBf8XcNkWRckJr1Et1Hi7FH/view?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-surface border border-borderWarm hover:border-accent hover:bg-[#fffdf7] hover:-translate-y-0.5 rounded-2xl p-4 flex flex-col justify-between gap-2.5 transition-all"
+        >
+          <div>
+            <div class="font-semibold text-sm leading-snug text-textMain mb-1">
+              Microsoft Excel Basic Formula
+            </div>
+            <div class="text-xs text-muted">MySkill Short Class · Jan 2026</div>
+          </div>
+          <div class="text-xs font-semibold text-accentDark">Buka Sertifikat →</div>
+        </a>
+
+        <a
+          href="https://drive.google.com/file/d/1PiJ_idRVkmfhYK_SF9FWPdfDsq_WsDfM/view?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-surface border border-borderWarm hover:border-accent hover:bg-[#fffdf7] hover:-translate-y-0.5 rounded-2xl p-4 flex flex-col justify-between gap-2.5 transition-all"
+        >
+          <div>
+            <div class="font-semibold text-sm leading-snug text-textMain mb-1">
+              HR People Analytics
+            </div>
+            <div class="text-xs text-muted">MySkill Short Class · Jan 2026</div>
+          </div>
+          <div class="text-xs font-semibold text-accentDark">Buka Sertifikat →</div>
+        </a>
+
+        <a
+          href="https://drive.google.com/file/d/1Ug7GVvaL5Levn2Xvg3C8YmAKeDnHozQB/view?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-surface border border-borderWarm hover:border-accent hover:bg-[#fffdf7] hover:-translate-y-0.5 rounded-2xl p-4 flex flex-col justify-between gap-2.5 transition-all"
+        >
+          <div>
+            <div class="font-semibold text-sm leading-snug text-textMain mb-1">
+              Design Principles
+            </div>
+            <div class="text-xs text-muted">MySkill Short Class · Jan 2026</div>
+          </div>
+          <div class="text-xs font-semibold text-accentDark">Buka Sertifikat →</div>
+        </a>
+
+        <a
+          href="https://drive.google.com/file/d/1HffVXR2Khs1odM8GZ_S6zXm3AVz40cCn/view?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-surface border border-borderWarm hover:border-accent hover:bg-[#fffdf7] hover:-translate-y-0.5 rounded-2xl p-4 flex flex-col justify-between gap-2.5 transition-all"
+        >
+          <div>
+            <div class="font-semibold text-sm leading-snug text-textMain mb-1">
+              English Learning Program — Adult Level 2
+            </div>
+            <div class="text-xs text-muted">EFE Indonesia · Feb 2025</div>
+          </div>
+          <div class="text-xs font-semibold text-accentDark">Buka Sertifikat →</div>
+        </a>
+
+        <a
+          href="https://drive.google.com/file/d/1yk0OvOj5t0cMG0uODP6g2bz6JmhTLBq0/view?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-surface border border-borderWarm hover:border-accent hover:bg-[#fffdf7] hover:-translate-y-0.5 rounded-2xl p-4 flex flex-col justify-between gap-2.5 transition-all"
+        >
+          <div>
+            <div class="font-semibold text-sm leading-snug text-textMain mb-1">
+              Delegate — National Networking Space 7.0
+            </div>
+            <div class="text-xs text-muted">AIESEC · 2025</div>
+          </div>
+          <div class="text-xs font-semibold text-accentDark">Buka Sertifikat →</div>
+        </a>
+
+        <a
+          href="https://drive.google.com/file/d/1_WO3ml2Kdr_ij7s6a8wisJ3AG6S2yoZX/view?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-surface border border-borderWarm hover:border-accent hover:bg-[#fffdf7] hover:-translate-y-0.5 rounded-2xl p-4 flex flex-col justify-between gap-2.5 transition-all"
+        >
+          <div>
+            <div class="font-semibold text-sm leading-snug text-textMain mb-1">
+              Delegate — AIESEC Future Leaders Summer Peak
+            </div>
+            <div class="text-xs text-muted">AIESEC in UIN Jakarta · Jul 2024</div>
+          </div>
+          <div class="text-xs font-semibold text-accentDark">Buka Sertifikat →</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 8. Bagian Kontak (Box Warm) -->
+    <section id="kontak" class="py-12 sm:py-16">
+      <div class="bg-surfaceWarm border border-borderWarm rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-5">
+        <div>
+          <h2 class="font-serif text-3xl font-normal tracking-tight text-textMain mb-1">Kontak</h2>
+          <p class="text-sm sm:text-[15px] text-muted">
+            <a href="mailto:sr.ayuindh@gmail.com" class="hover:text-accentDark underline underline-offset-4 transition-colors">sr.ayuindh@gmail.com</a>
+            · +62 851-1734-4820
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <a
+            href="https://wa.me/6285117344820"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-accent hover:bg-accentDark text-white text-sm font-semibold transition-colors"
+          >
+            Chat WhatsApp
+          </a>
+          <a
+            href="https://drive.google.com/file/d/1NsYMvf8ChKoSqDKC3r4vyaiC139_0e8H/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-surface hover:border-accent hover:text-accentDark border border-borderWarm text-textMain text-sm font-semibold transition-colors"
+          >
+            Lihat CV (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="text-center py-9 px-5 text-xs sm:text-[13px] text-muted">
+    © 2026 Sri Ayu Indah Lestari · Jakarta Barat
+  </footer>
+
+</body>
+</html>
